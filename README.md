@@ -1,6 +1,8 @@
 # How I Hardened My Mac’s Firewall with Stealth Mode
 
-![Portfolio card: Hardening my Mac with Stealth Mode](assets/project-card.jpg)
+[![Cover slide from the project presentation](docs/presentation-cover.jpg)](https://github.com/Cyber-Trails/Mac-Firewall-Stealth-Mode/raw/refs/heads/main/docs/Mac-Firewall-Stealth-Mode.pdf)
+
+[**Download the full presentation (PDF)**](https://github.com/Cyber-Trails/Mac-Firewall-Stealth-Mode/raw/refs/heads/main/docs/Mac-Firewall-Stealth-Mode.pdf) · [View the project card](assets/project-card.jpg)
 
 **Mildred Owens · Home lab endpoint security · December 2026**
 
